@@ -1,0 +1,16 @@
+{
+  "routes": [
+    {
+      "name": "Default-Router",
+      "cidr": "0.0.0.0/0",
+      "nextHop": "10.0.0.1",
+      "interface": "eth0"
+    },
+    {
+      "name": "Local-LAN-Router",
+      "cidr": "192.168.1.0/24",
+      "nextHop": null,
+      "interface": "eth1"
+    }
+  ]
+}
